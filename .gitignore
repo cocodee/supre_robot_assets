@@ -1,0 +1,32 @@
+# Local agent/editor state
+.codex
+.claude/
+.vscode/
+.idea/
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Large archive exports should not be committed.
+*.tar
+*.tar.*
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# Generated logs and temporary files
+*.log
+tmp/
+temp/
+cache/
